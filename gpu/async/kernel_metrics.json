@@ -1,0 +1,9 @@
+{
+  "roll": "SP23-BCS-114",
+  "version": "async",
+  "image_size": "4096x4096",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "kernel_ms": 0.29708799719810486,
+  "speedup_vs_naive": 2.420616135494796,
+  "async_ms": 5.46611213684082
+}

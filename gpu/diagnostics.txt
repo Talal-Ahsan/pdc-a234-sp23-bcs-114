@@ -1,0 +1,12 @@
+NVIDIA GeForce RTX 4060 Laptop GPU
+cuFuncGetAttribute naive SHARED_SIZE_BYTES = 0
+naive 0.71914 ms compute, 6.13094 ms with copies, verified
+cuFuncGetAttribute tiled SHARED_SIZE_BYTES = 6144
+optimized 0.27418 ms compute, 5.68115 ms with copies, verified
+cuFuncGetAttribute band_blur SHARED_SIZE_BYTES = 6144
+CUDA events in ms, H2D start / kernel start / end / D2H end
+stream 0 0.0455 0.7922 0.9042 3.5084
+stream 1 0.7937 1.4837 1.5882 4.1476
+stream 2 1.4852 2.1762 2.2907 4.7868
+stream 3 2.1778 2.8674 2.943 5.4261
+async 0.29709 ms compute, 5.46611 ms with copies, verified

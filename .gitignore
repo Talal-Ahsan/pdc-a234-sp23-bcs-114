@@ -1,0 +1,10 @@
+__pycache__/
+*.raw
+*.exe
+log.txt
+*.lock
+per_ip.json
+artifacts/
+spark-warehouse/
+*.class
+*.jar
