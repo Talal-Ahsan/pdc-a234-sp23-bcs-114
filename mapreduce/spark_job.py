@@ -37,10 +37,10 @@ if __name__=='__main__':
         pids=sc.accumulator(set(),Union())
         path=str(Path('log.txt').resolve())
         total=os.path.getsize(path)
-        chunks=[(path,total*i//16,total*(i+1)//16) for i in range(16)]
-        sc.setJobDescription('GET path counts across 16 input partitions')
+        chunks=[(path,total*i//2,total*(i+1)//2) for i in range(2)]
+        sc.setJobDescription('GET path counts across 2 input partitions')
         start=time.perf_counter()
-        counts=(sc.parallelize(chunks,16).mapPartitions(partition)
+        counts=(sc.parallelize(chunks,2).mapPartitions(partition)
                 .reduceByKey(lambda a,b:a+b,numPartitions=2))
         top=counts.takeOrdered(20,key=lambda pair:(-pair[1],pair[0]))
         elapsed=time.perf_counter()-start
@@ -55,3 +55,4 @@ if __name__=='__main__':
         (folder/'workers.txt').write_text(str(sorted(pids.value)))
     finally:
         sc.stop()
+

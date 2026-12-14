@@ -1,0 +1,8 @@
+/checkout	62822
+/about	62811
+/favicon.ico	62702
+/login	62579
+/images/logo.png	62433
+/index.html	62395
+/api/search	62311
+/api/items	61947
